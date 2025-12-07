@@ -1,0 +1,42 @@
+itil4-foundation-study/
+│
+├── 00-admin/
+│   ├── study-plan.docx
+│   ├── study-schedule.md
+│   └── project-overview.md
+│
+├── 01-syllabus/
+│   ├── itil4-foundation-syllabus.pdf
+│   └── syllabus-breakdown.md
+│
+├── 02-transcripts/
+│   ├── transcript-simplilearn-main.txt
+│   ├── transcript-simplilearn-alt.txt
+│   └── transcript-cram-course.txt
+│
+├── 03-notes/
+│   ├── notes-key-concepts.md
+│   ├── notes-four-dimensions.md
+│   ├── notes-svs.md
+│   ├── notes-guiding-principles.md
+│   ├── notes-service-value-chain.md
+│   ├── notes-practices-high-priority.md
+│   ├── notes-practices-medium-priority.md
+│   └── notes-practices-overview.md
+│
+├── 04-cheat-sheets/
+│   ├── cheat-high-risk-definitions.md
+│   ├── cheat-guiding-principles.md
+│   ├── cheat-practices.md
+│   └── cheat-value-chain.md
+│
+├── 05-mock-exams/
+│   ├── mock-questions-set1.md
+│   ├── mock-questions-set2.md
+│   ├── mock-questions-set3.md
+│   └── answer-explanations.md
+│
+└── 06-revision/
+    ├── quick-revision-master.md
+    ├── final-week-cram-sheet.md
+    └── exam-strategy.md
